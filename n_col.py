@@ -115,7 +115,7 @@ class NCol(layout.Layout):
                         f"moving container {cur_col.nodes[-1].id} right.")
           move_counter.increment()
           focused = workspace.find_focused()
-          cur_col.nodes[0].command(self.transform_command("move left"))
+          cur_col.nodes[-1].command(self.transform_command("move right"))
           if focused:
             focused.command("focus")
           caused_mutation = True
